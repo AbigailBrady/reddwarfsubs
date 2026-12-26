@@ -55,7 +55,7 @@ I spent the night with Gary.
 
 13
 00:02:04,200 --> 00:02:07,955
-You're ex-husband, Gary, my business rival?
+Your ex-husband, Gary, my business rival?
 What are you telling me, Kelly?!
 
 14
@@ -88,7 +88,7 @@ He isn't your android.
 
 21
 00:02:49,640 --> 00:02:53,474
-Wait a minute! I know this one. Don't tell me, don't tell me, Don't tell me...
+Wait a minute! I know this one. Don't tell me, don't tell me, don't tell me...
 
 22
 00:02:53,560 --> 00:02:56,791
@@ -283,7 +283,7 @@ There appears to be a frog in my bidet."
 
 65
 00:05:21,680 --> 00:05:24,957
-Is it, well what's that one about "Your father was a baboon's rump,
+Is it? Well, what's that one about "Your father was a baboon's rump,
 
 66
 00:05:25,040 --> 00:05:28,829
@@ -337,7 +337,7 @@ lah, soh, fah, me, ray, doh #
 77
 00:06:03,480 --> 00:06:08,429
 - What are you drivelling about?
-- "Hol Rock." It'll be whole new sound.
+- "Hol Rock." It'll be a whole new sound.
 
 78
 00:06:08,520 --> 00:06:13,833
@@ -457,7 +457,7 @@ called the Nova 5. They've crash landed.
 
 104
 00:07:41,080 --> 00:07:45,153
-I hope they've got some spare odd and sods on board.
+I hope they've got some spare odds and sods on board.
 We're a bit short on a few supplies.
 
 105
@@ -517,7 +517,7 @@ Thank goodness! My name's Kryten.
 
 117
 00:08:36,880 --> 00:08:40,555
-I'm the service mechanoid about the Nova 5.
+I'm the service mechanoid aboard the Nova 5.
 We've had a terrible accident.
 
 118
@@ -827,7 +827,7 @@ alarms. You made me put them in the airlock.
 
 184
 00:13:54,240 --> 00:13:57,039
-No, that was a mistake they really
+No, that was a mistake, they really
 look terrific on you. I'd wear them.
 
 185
@@ -895,7 +895,7 @@ No... You look absolutely perfect.
 
 200
 00:15:12,840 --> 00:15:15,036
-Are you ok? Your eyes are watering.
+Are you OK? Your eyes are watering.
 
 201
 00:15:15,120 --> 00:15:19,114
@@ -1308,7 +1308,7 @@ Androids.
 293
 00:22:57,840 --> 00:23:03,233
 - That stupid soap opera? Why?
-- Because, for half an hour a week. I can forget I'm me.
+- Because, for half an hour a week, I can forget I'm me.
 
 294
 00:23:03,320 --> 00:23:06,119
@@ -1331,7 +1331,7 @@ I have strange thoughts when I'm asleep.
 298
 00:23:18,000 --> 00:23:22,915
 - Yeah, they're called dreams.
-- My favourite is that, I'm in a garden.
+- My favourite is that I'm in a garden.
 
 299
 00:23:24,040 --> 00:23:27,874
@@ -1458,7 +1458,7 @@ why'd you throw it away in the first place?"
 
 326
 00:25:26,440 --> 00:25:29,239
-Kryten, you got never got a thing from those movies I showed you, did ya?
+Kryten, you never got a thing from those movies I showed you, did ya?
 
 327
 00:25:29,320 --> 00:25:33,553
