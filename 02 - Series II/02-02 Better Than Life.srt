@@ -211,7 +211,7 @@ See what I mean?
 47
 00:04:17,400 --> 00:04:21,189
 There's everything here, all the mail,
-entertainment cassettes a new batch of movies!
+entertainment cassettes, a new batch of movies!
 
 48
 00:04:21,280 --> 00:04:27,276
@@ -293,7 +293,7 @@ Bung it on.
 
 65
 00:05:32,520 --> 00:05:38,471
-The the 11th Generation AI computer aboard
+The 11th Generation AI computer aboard
 the Scott Fitzgerald. He's got an IQ of 8000.
 
 66
@@ -425,7 +425,7 @@ Relax, it doesn't matter now. They're not going to catch you now, are they?
 96
 00:07:47,840 --> 00:07:52,789
 What do you mean? Just because we're three million years
-into deep space and human species is extinct?
+into deep space and the human species is extinct?
 
 97
 00:07:52,880 --> 00:07:55,793
@@ -450,7 +450,7 @@ Rear Admiral?
 
 102
 00:08:09,440 --> 00:08:12,637
-Every time I take an exam. I tell her I've passed.
+Every time I take an exam I tell her I've passed.
 
 103
 00:08:12,720 --> 00:08:16,315
@@ -546,7 +546,7 @@ Sleep.
 
 124
 00:09:56,760 --> 00:10:01,436
-- (SIGHS) No, me, neither.
+- (SIGHS) No, me neither.
 - Hmmm.
 
 125
@@ -573,7 +573,7 @@ he'd gone away and wasn't coming back.
 
 130
 00:10:22,520 --> 00:10:24,511
-So, I wanted to know where like. you know?
+So, I wanted to know where like. You know?
 
 131
 00:10:24,600 --> 00:10:30,118
@@ -803,7 +803,7 @@ of the Bible, and is believed to read...
 180
 00:13:47,720 --> 00:13:50,712
 "All characters portrayed
-within this book are fictitious.
+within this book are fictitious,
 
 181
 00:13:50,800 --> 00:13:54,794
@@ -836,7 +836,7 @@ Sure, it's bad news for him, but on the other hand
 
 187
 00:14:14,240 --> 00:14:18,074
-but it's party time for all the little worms.
+it's party time for all the little worms.
 
 188
 00:14:22,240 --> 00:14:24,390
@@ -1022,7 +1022,7 @@ A couple of miles? How are we supposed to get there?
 
 230
 00:17:44,520 --> 00:17:48,753
-Anyway you want. After all, this is Better Than Life.
+Any way you want. After all, this is Better Than Life.
 
 231
 00:17:49,200 --> 00:17:51,589
@@ -1165,7 +1165,7 @@ Twice in one lifetime? I'm turning into Hugh Hefner.
 
 263
 00:20:37,840 --> 00:20:40,480
-- Have you checked into to your room, yet?
+- Have you checked into your room, yet?
 - What room?
 
 264
@@ -1217,7 +1217,7 @@ We know an admiral. Come on!
 
 274
 00:21:23,080 --> 00:21:26,914
-Admiral Rimmer, sir. Field Marshall Clifton
+Admiral Rimmer, sir. Field Marshal Clifton
 sends his compliments
 
 275
@@ -1440,7 +1440,7 @@ No. That's a stupid way round.
 
 325
 00:25:32,680 --> 00:25:36,469
-Ah, this a great game, Lister.
+Ah, this is a great game, Lister.
 I couldn't be happier.
 
 326
@@ -1533,7 +1533,7 @@ What am I going to do? I'm broke.
 
 347
 00:26:44,480 --> 00:26:47,313
-I'll pay, man. I'll pay- I'll Pay-.
+I'll pay, man. I'll pay- I'll pay-
 
 348
 00:26:50,560 --> 00:26:52,551
@@ -1556,7 +1556,7 @@ most in the whole world, a tarantula crawling up my trousers!
 
 352
 00:27:08,800 --> 00:27:12,077
-- Rimmer, This is getting out of hand!
+- Rimmer, this is getting out of hand!
 - Do you think I don't know that?!
 
 353
